@@ -1,0 +1,11 @@
+{"questions": [
+ {"id": "Q1", "type": "mcq", "difficulty": "medium", "stem": "Which band keeps the same width during skeletal muscle contraction?",
+  "options": ["I-band", "H-zone", "A-band", "Distance between Z-lines"], "answer": "C",
+  "explanation": "The A-band equals the length of the thick filament, which does not shorten.",
+  "distractors": {"A": "I-band narrows as overlap increases.", "B": "H-zone narrows or disappears.", "D": "Z-lines move closer as the sarcomere shortens."},
+  "section": "1", "refs": ["S0004", "D2"]},
+ {"id": "Q2", "type": "tf", "difficulty": "easy", "stem": "Calcium binds tropomyosin directly to expose the binding sites on actin.", "answer": "False",
+  "explanation": "Ca2+ binds troponin; tropomyosin then moves.", "section": "2", "refs": ["S0005"]},
+ {"id": "Q3", "type": "case", "difficulty": "hard", "stem": "A body found several hours after death has rigid muscles. Explain the mechanism using the cross-bridge cycle.",
+  "answer": "ATP is depleted, so myosin heads cannot detach from actin and remain bound.", "explanation": "ATP binding is what detaches myosin; without it the cross-bridges stay locked (rigor mortis).",
+  "section": "3", "refs": ["S0007"]}]}

@@ -1,0 +1,3 @@
+[{"id": "V001", "inspected": "contact_sheet", "kind": "title", "title": "Skeletal Muscle Contraction", "description": "Title slide listing the three objectives.", "important": false},
+ {"id": "V003", "inspected": "image", "kind": "slide", "title": "Sliding Filament Theory", "description": "Fully built slide: actin slides over myosin; sarcomere shortens; H-zone and I-band narrow, A-band constant.", "relationships": ["sarcomere shortening -> H-zone & I-band narrow"]},
+ {"id": "D3", "inspected": "image", "kind": "slide", "title": "Excitation-Contraction Coupling", "description": "Three-step chain from action potential to tropomyosin movement.", "relationships": ["action potential -> T-tubules -> SR Ca2+ release -> troponin -> tropomyosin shift"]}]

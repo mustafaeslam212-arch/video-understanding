@@ -1,0 +1,9 @@
+# local environment (rebuilt by scripts/setup.py)
+.venv/
+config.json
+__pycache__/
+*.pyc
+.pytest_cache/
+# generated fixtures / project workspaces
+tests/fixtures/generated/
+video-understanding/

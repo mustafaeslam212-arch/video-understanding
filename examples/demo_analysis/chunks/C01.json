@@ -1,0 +1,13 @@
+{"chunk_id": "C01",
+ "summary": "Introduces skeletal muscle contraction: sliding filament theory, excitation-contraction coupling via calcium, and the ATP-dependent cross-bridge cycle.",
+ "topics": [
+  {"title": "Sliding filament theory", "items": [
+    {"text": "Thin actin filaments slide over thick myosin filaments.", "kind": "principle", "provenance": "instructor", "refs": ["S0003"]},
+    {"text": "The sarcomere shortens; filament length does not change. H-zone and I-band narrow, A-band constant.", "kind": "mechanism", "provenance": "source", "refs": ["D2", "S0004"]}]},
+  {"title": "Excitation-contraction coupling", "items": [
+    {"text": "Action potential travels down T-tubules; Ca2+ released from the sarcoplasmic reticulum binds troponin and tropomyosin moves.", "kind": "process", "provenance": "instructor", "refs": ["S0005", "D3"]}]},
+  {"title": "Cross-bridge cycle", "items": [
+    {"text": "Myosin binds actin, power stroke releases ADP + Pi, new ATP detaches myosin; without ATP the muscle stays rigid (rigor mortis).", "kind": "process", "provenance": "instructor", "refs": ["S0007", "D4"]}]}],
+ "terms": [{"term": "Sarcomere", "definition": "Contractile unit of a myofibril between two Z-lines.", "arabic": "القسيم العضلي", "provenance": "ai", "refs": []}],
+ "unclear": [],
+ "visuals_discussed": ["V001", "V002", "V003", "V004", "V005"]}

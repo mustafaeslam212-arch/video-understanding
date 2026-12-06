@@ -1,0 +1,37 @@
+{"title": "Skeletal Muscle Contraction", "subtitle": "انقباض العضلات الهيكلية — demo dataset", "instructor": "Dr. Sara (synthetic)",
+ "domain": "medical", "language": "en",
+ "objectives": ["Explain the sliding filament theory", "Describe excitation-contraction coupling and the role of Ca2+", "Outline the cross-bridge cycle and why ATP is required"],
+ "prerequisites": ["Basic structure of a myofibril (actin, myosin, Z-lines)"],
+ "sections": [
+  {"id": "1", "title": "Sliding filament theory", "title_alt": "نظرية انزلاق الخيوط",
+   "summary": "Contraction happens because filaments slide past each other, not because they shorten.", "refs": ["S0003-S0004"],
+   "items": [
+    {"text": "Thin actin filaments slide over thick myosin filaments.", "kind": "principle", "provenance": "instructor", "refs": ["S0003"]},
+    {"text": "The sarcomere shortens but the filaments keep their length; H-zone and I-band narrow while the A-band stays constant.", "kind": "mechanism", "provenance": "source", "refs": ["D2", "S0004"]},
+    {"text": "العضلة دي أساس فهم الـ rehabilitation — the instructor stressed this is foundational for rehab.", "kind": "application", "provenance": "instructor", "refs": ["S0002"], "confidence": "medium"}],
+   "explanations": [{"concept": "Why the A-band stays constant", "explanation": "The A-band is the length of the thick (myosin) filament. Since filaments do not shorten, the A-band width cannot change; only the zones of non-overlap (H-zone, I-band) shrink as overlap increases.",
+     "steps": ["Myosin heads pull actin toward the M-line", "Overlap between actin and myosin increases", "Non-overlap zones (H, I) narrow; A-band = myosin length stays the same"],
+     "misconceptions": ["Thinking the filaments themselves get shorter"], "based_on": ["S0004", "D2"]}],
+   "visuals": ["D2"]},
+  {"id": "2", "title": "Excitation-contraction coupling", "summary": "Electrical signal is converted into Ca2+ release that unblocks actin.", "refs": ["S0005"],
+   "items": [
+    {"text": "The action potential travels down the T-tubules.", "kind": "process", "provenance": "source", "refs": ["D3", "S0005"]},
+    {"text": "Ca2+ released from the sarcoplasmic reticulum binds troponin; tropomyosin moves off the binding sites.", "kind": "mechanism", "provenance": "instructor", "refs": ["S0005"]}],
+   "explanations": [], "visuals": ["D3"]},
+  {"id": "3", "title": "Cross-bridge cycle", "summary": "ATP-driven cycle of binding, power stroke and detachment.", "refs": ["S0007"],
+   "items": [
+    {"text": "Myosin head binds actin; the power stroke releases ADP + Pi; a new ATP detaches myosin.", "kind": "process", "provenance": "source", "refs": ["D4", "S0007"]},
+    {"text": "Without ATP myosin cannot detach, so the muscle stays rigid (rigor mortis).", "kind": "clinical", "provenance": "instructor", "refs": ["S0007"]}],
+   "explanations": [], "visuals": ["D4"]}],
+ "glossary": [
+  {"term": "Sarcomere", "definition": "Contractile unit between two Z-lines.", "arabic": "القسيم العضلي", "provenance": "ai", "refs": []},
+  {"term": "Troponin", "definition": "Ca2+-binding regulatory protein on the thin filament.", "arabic": "التروبونين", "provenance": "instructor", "refs": ["S0005"]}],
+ "comparisons": [{"title": "Band changes during contraction", "columns": ["Band / zone", "During contraction", "Reason"],
+   "rows": [["A-band", "Constant", "= myosin length"], ["I-band", "Narrows", "more overlap"], ["H-zone", "Narrows / disappears", "more overlap"]],
+   "provenance": "source", "refs": ["D2", "S0004"]}],
+ "relations": [
+  {"source": "Action potential", "relation": "triggers", "target": "Ca2+ release", "provenance": "instructor", "refs": ["S0005"]},
+  {"source": "Ca2+", "relation": "binds", "target": "Troponin", "provenance": "instructor", "refs": ["S0005"]},
+  {"source": "ATP", "relation": "required for", "target": "Myosin detachment", "provenance": "instructor", "refs": ["S0007"]}],
+ "revision_summary": ["Filaments slide; they do not shorten.", "Ca2+ binding to troponin unblocks actin.", "ATP is needed to DETACH myosin — no ATP = rigor."],
+ "external_sources": []}

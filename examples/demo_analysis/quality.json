@@ -1,0 +1,4 @@
+{"findings": [
+ {"category": "missing_explanation", "detail": "The role of the T-tubule voltage sensor (DHP receptor) and ryanodine receptor is not explained in the lecture.", "severity": "info", "refs": ["S0005"], "suggestion": "Covered only in the AI explanation if requested; not lecture content."},
+ {"category": "ambiguous", "detail": "Arabic aside about rehabilitation does not state which rehab context is meant.", "severity": "info", "refs": ["S0002"]}],
+ "coverage_note": "All seven transcript segments and four slides are represented."}
